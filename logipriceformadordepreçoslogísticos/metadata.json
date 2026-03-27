@@ -1,0 +1,5 @@
+{
+  "name": "LogiPrice - Formador de Preços Logísticos",
+  "description": "Calculadora avançada de fretes para cargas indivisíveis, considerando dimensões, legislação, tributação, escoltas e custos operacionais.",
+  "requestFramePermissions": []
+}
